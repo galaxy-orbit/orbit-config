@@ -10,9 +10,6 @@ Part of the [Orbit framework](https://github.com/galaxy-orbit/packages) — a Ne
 ```bash
 bun add @galaxy-stack/orbit-config
 ```
-
-# @galaxy-stack/orbit-config
-
 ## Mô tả
 Module quản lý cấu hình cho Orbit với hỗ trợ environment variables và Zod validation.
 
