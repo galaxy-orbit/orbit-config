@@ -1,6 +1,6 @@
 {
   "name": "@galaxy-stack/orbit-config",
-  "version": "0.1.11",
+  "version": "0.1.12",
   "description": "Configuration module for Orbit framework",
   "type": "module",
   "main": "./dist/index.js",
@@ -20,7 +20,7 @@
     "changeset": "changeset"
   },
   "dependencies": {
-    "@galaxy-stack/orbit-core": "^0.3.0"
+    "@galaxy-stack/orbit-core": "^0.4.0"
   },
   "devDependencies": {
     "@types/bun": "latest",
@@ -32,7 +32,18 @@
   "peerDependencies": {
     "reflect-metadata": "^0.2.0"
   },
+  "keywords": [
+    "orbit",
+    "bun",
+    "config",
+    "configuration",
+    "env",
+    "dotenv",
+    "zod",
+    "nestjs-style"
+  ],
   "author": "Orbit Team",
+  "sideEffects": false,
   "license": "MIT",
   "publishConfig": {
     "access": "public"
